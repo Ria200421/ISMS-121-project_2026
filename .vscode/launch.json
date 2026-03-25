@@ -8,7 +8,7 @@
             "type": "msedge",
             "request": "launch",
             "name": "Open CatApp.html",
-            "file": "c:\\Users\\NEW\\isms-121-project_2026\\CatApp.html"
+            "file": "${file}"
         }
     ]
 }
